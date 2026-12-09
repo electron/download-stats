@@ -1,12 +1,8 @@
 {
-  "start": "2025-06-09",
-  "end": "2026-12-09",
+  "start": "2025-06-10",
+  "end": "2026-12-10",
   "package": "electron-nightly",
   "downloads": [
-    {
-      "downloads": 103,
-      "day": "2025-06-09"
-    },
     {
       "downloads": 32,
       "day": "2025-06-10"
@@ -1996,7 +1992,7 @@
       "day": "2026-10-19"
     },
     {
-      "downloads": 0,
+      "downloads": 562,
       "day": "2026-10-20"
     },
     {
@@ -2192,12 +2188,16 @@
       "day": "2026-12-07"
     },
     {
-      "downloads": 0,
+      "downloads": 166,
       "day": "2026-12-08"
     },
     {
       "downloads": 0,
       "day": "2026-12-09"
+    },
+    {
+      "downloads": 0,
+      "day": "2026-12-10"
     }
   ]
 }
