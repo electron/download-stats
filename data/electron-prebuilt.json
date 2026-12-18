@@ -1,12 +1,8 @@
 {
-  "start": "2025-06-18",
-  "end": "2026-12-18",
+  "start": "2025-06-19",
+  "end": "2026-12-19",
   "package": "electron-prebuilt",
   "downloads": [
-    {
-      "downloads": 773,
-      "day": "2025-06-18"
-    },
     {
       "downloads": 498,
       "day": "2025-06-19"
@@ -2192,12 +2188,16 @@
       "day": "2026-12-16"
     },
     {
-      "downloads": 0,
+      "downloads": 955,
       "day": "2026-12-17"
     },
     {
       "downloads": 0,
       "day": "2026-12-18"
+    },
+    {
+      "downloads": 0,
+      "day": "2026-12-19"
     }
   ]
 }
