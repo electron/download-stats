@@ -8,7 +8,7 @@
 
 | Month | Daily Downloads |
 | :---: | ---: |
-| 2025-06 | 58,793 |
+| 2025-06 | 55,852 |
 | 2025-07 | 187,774 |
 | 2025-08 | 195,639 |
 | 2025-09 | 245,214 |
@@ -33,76 +33,76 @@
 > Download counts for the latest release in each supported version.
 
 
-### v46.0.0-beta.6
+### v46.0.0-beta.7
 
-<details><summary>Download Data (2,455 total downloads)</summary>
+<details><summary>Download Data (1,208 total downloads)</summary>
 
 | File | Downloads |
 | :--- | ---: |
-| `electron-v46.0.0-beta.6-linux-x64.zip` | 493 |
-| `SHASUMS256.txt` | 394 |
-| `electron-v46.0.0-beta.6-win32-x64.zip` | 248 |
-| `electron-v46.0.0-beta.6-darwin-arm64.zip` | 129 |
-| `electron-v46.0.0-beta.6-win32-arm64.zip` | 40 |
-| `electron-v46.0.0-beta.6-darwin-x64.zip` | 37 |
-| `electron-v46.0.0-beta.6-linux-arm64.zip` | 36 |
-| `electron-v46.0.0-beta.6-mas-arm64.zip` | 18 |
-| `electron-v46.0.0-beta.6-mas-x64.zip` | 18 |
+| `electron-v46.0.0-beta.7-win32-x64.zip` | 86 |
+| `electron-v46.0.0-beta.7-linux-x64.zip` | 71 |
+| `SHASUMS256.txt` | 43 |
+| `electron-v46.0.0-beta.7-darwin-arm64.zip` | 30 |
+| `electron-v46.0.0-beta.7-darwin-x64.zip` | 15 |
+| `electron-v46.0.0-beta.7-linux-arm64.zip` | 15 |
+| `electron-v46.0.0-beta.7-win32-arm64.zip` | 13 |
+| `electron-v46.0.0-beta.7-mas-arm64.zip` | 12 |
+| `electron-v46.0.0-beta.7-mas-x64.zip` | 12 |
 
 </details>
 
 ### v45.8.2
 
-<details><summary>Download Data (486,122 total downloads)</summary>
+<details><summary>Download Data (708,778 total downloads)</summary>
 
 | File | Downloads |
 | :--- | ---: |
-| `SHASUMS256.txt` | 225,260 |
-| `electron-v45.8.2-win32-x64.zip` | 115,994 |
-| `electron-v45.8.2-linux-x64.zip` | 66,768 |
-| `electron-v45.8.2-darwin-arm64.zip` | 40,698 |
-| `electron-v45.8.2-darwin-x64.zip` | 15,075 |
-| `electron-v45.8.2-linux-arm64.zip` | 3,260 |
-| `electron-v45.8.2-win32-arm64.zip` | 2,673 |
-| `electron-v45.8.2-mas-arm64.zip` | 222 |
-| `electron-v45.8.2-mas-x64.zip` | 121 |
+| `SHASUMS256.txt` | 325,005 |
+| `electron-v45.8.2-win32-x64.zip` | 167,123 |
+| `electron-v45.8.2-linux-x64.zip` | 102,430 |
+| `electron-v45.8.2-darwin-arm64.zip` | 59,898 |
+| `electron-v45.8.2-darwin-x64.zip` | 23,208 |
+| `electron-v45.8.2-linux-arm64.zip` | 6,103 |
+| `electron-v45.8.2-win32-arm64.zip` | 4,512 |
+| `electron-v45.8.2-mas-arm64.zip` | 301 |
+| `electron-v45.8.2-mas-x64.zip` | 159 |
 
 </details>
 
 ### v44.13.3
 
-<details><summary>Download Data (32,138 total downloads)</summary>
+<details><summary>Download Data (52,916 total downloads)</summary>
 
 | File | Downloads |
 | :--- | ---: |
-| `SHASUMS256.txt` | 10,558 |
-| `electron-v44.13.3-win32-x64.zip` | 6,296 |
-| `electron-v44.13.3-linux-x64.zip` | 6,280 |
-| `electron-v44.13.3-darwin-arm64.zip` | 3,191 |
-| `electron-v44.13.3-win32-arm64.zip` | 1,222 |
-| `electron-v44.13.3-darwin-x64.zip` | 891 |
-| `electron-v44.13.3-linux-arm64.zip` | 458 |
-| `electron-v44.13.3-mas-arm64.zip` | 23 |
-| `electron-v44.13.3-mas-x64.zip` | 21 |
+| `SHASUMS256.txt` | 17,738 |
+| `electron-v44.13.3-linux-x64.zip` | 11,818 |
+| `electron-v44.13.3-win32-x64.zip` | 10,284 |
+| `electron-v44.13.3-darwin-arm64.zip` | 5,367 |
+| `electron-v44.13.3-win32-arm64.zip` | 1,898 |
+| `electron-v44.13.3-darwin-x64.zip` | 1,455 |
+| `electron-v44.13.3-linux-arm64.zip` | 675 |
+| `electron-v44.13.3-mas-arm64.zip` | 35 |
+| `electron-v44.13.3-mas-x64.zip` | 31 |
 
 </details>
 
 ### v43.10.1
 
-<details><summary>Download Data (17,992 total downloads)</summary>
+<details><summary>Download Data (28,394 total downloads)</summary>
 
 | File | Downloads |
 | :--- | ---: |
-| `SHASUMS256.txt` | 5,941 |
-| `electron-v43.10.1-linux-x64.zip` | 3,084 |
-| `electron-v43.10.1-win32-x64.zip` | 2,922 |
-| `electron-v43.10.1-darwin-arm64.zip` | 1,943 |
-| `electron-v43.10.1-darwin-x64.zip` | 826 |
-| `electron-v43.10.1-win32-ia32.zip` | 558 |
-| `electron-v43.10.1-linux-arm64.zip` | 367 |
-| `electron-v43.10.1-win32-arm64.zip` | 287 |
-| `electron-v43.10.1-linux-armv7l.zip` | 73 |
-| `electron-v43.10.1-mas-arm64.zip` | 30 |
-| `electron-v43.10.1-mas-x64.zip` | 27 |
+| `SHASUMS256.txt` | 9,630 |
+| `electron-v43.10.1-linux-x64.zip` | 5,360 |
+| `electron-v43.10.1-win32-x64.zip` | 4,681 |
+| `electron-v43.10.1-darwin-arm64.zip` | 3,179 |
+| `electron-v43.10.1-darwin-x64.zip` | 1,259 |
+| `electron-v43.10.1-win32-ia32.zip` | 794 |
+| `electron-v43.10.1-linux-arm64.zip` | 658 |
+| `electron-v43.10.1-win32-arm64.zip` | 386 |
+| `electron-v43.10.1-linux-armv7l.zip` | 119 |
+| `electron-v43.10.1-mas-arm64.zip` | 43 |
+| `electron-v43.10.1-mas-x64.zip` | 41 |
 
 </details>
